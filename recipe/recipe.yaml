@@ -1,5 +1,5 @@
 context:
-  version: "5.9.3"
+  version: "5.9.4"
 
 package:
   name: flask-security-too
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flask-security-too/flask_security_too-${{ version }}.tar.gz
-  sha256: d58c57dd7f2ed85cfff3aa2a7f6491a9ee56327a0a5a02397120ff1041d2aaa0
+  sha256: 8acd654a0faa1bcc067f13b170f09576034c71490168a875557c747cd0f84070
   patches:
     - rename-pyproject-toml.patch
 
